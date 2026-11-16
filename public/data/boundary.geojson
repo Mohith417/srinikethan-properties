@@ -1,0 +1,24 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Srinikethan Properties - owner boundary reference",
+        "note": "Approximate. Traced from owner's sketch. Not a survey."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [77.588942, 13.246280],
+          [77.588692, 13.245688],
+          [77.589496, 13.245450],
+          [77.589568, 13.245710],
+          [77.590803, 13.245431],
+          [77.590955, 13.245765],
+          [77.588942, 13.246280]
+        ]]
+      }
+    }
+  ]
+}
