@@ -8,23 +8,11 @@ export default function Enquire() {
         </h2>
         <p className="mt-4 max-w-xl leading-relaxed text-mist">
           Three acres of revenue land near Devanahalli, at ₹24 Cr — ₹8 Cr per
-          acre. Call or write for the survey sketch, the boundary
+          acre. Write to us for the survey sketch, the boundary
           reference or to arrange a site visit.
         </p>
 
-        <div className="mt-10 grid gap-5 sm:grid-cols-2">
-          <a
-            href="tel:+919663719001"
-            className="hairline group border p-6 transition hover:border-gold"
-          >
-            <p className="text-[0.55rem] uppercase tracking-[0.32em] text-gold">
-              Phone
-            </p>
-            <p className="mt-2 font-serif text-2xl font-light text-ivory transition group-hover:text-gold">
-              +91 96637 19001
-            </p>
-          </a>
-
+        <div className="mt-10 grid gap-5">
           <a
             href="mailto:srinikethanproperties@gmail.com"
             className="hairline group border p-6 transition hover:border-gold"
