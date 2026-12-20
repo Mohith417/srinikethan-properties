@@ -10,7 +10,6 @@ const links: NavLink[] = [
   { label: "Concept", href: "#concept" },
   { label: "3D View", href: "#map" },
   { label: "Localities & Amenities", href: "#location" },
-  { label: "Survey Sketch", href: "/survey/survey-sketch.png", external: true },
 ];
 
 export default function Navbar() {
@@ -50,10 +49,12 @@ export default function Navbar() {
         </nav>
 
         <a
-          href="#enquire"
+          href="/survey/survey-sketch.png"
+          target="_blank"
+          rel="noopener noreferrer"
           className="hidden bg-gold px-6 py-3 text-xs font-medium tracking-[0.2em] text-obsidian transition hover:bg-gold-soft xl:inline-block"
         >
-          ENQUIRE NOW
+          SURVEY SKETCH
         </a>
 
         <button
@@ -79,8 +80,8 @@ export default function Navbar() {
               {l.label}
             </a>
           ))}
-          <a href="#enquire" onClick={() => setOpen(false)} className="bg-gold px-6 py-4 text-center text-xs font-medium tracking-[0.2em] text-obsidian">
-            ENQUIRE NOW
+          <a href="/survey/survey-sketch.png" target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)} className="bg-gold px-6 py-4 text-center text-xs font-medium tracking-[0.2em] text-obsidian">
+            SURVEY SKETCH
           </a>
         </nav>
       )}
